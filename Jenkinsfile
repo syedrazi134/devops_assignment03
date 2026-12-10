@@ -16,7 +16,7 @@ pipeline {
         NETWORK      = 'cicd-net'
         DB_CONTAINER = 'notes-db'
         APP_CONTAINER = 'notes-app'
-        RECIPIENTS   = 'your_email@gmail.com'   // <-- change me
+        RECIPIENTS   = 'sayedrazi121618@gmail.com'   // <-- change me
     }
 
     stages {
